@@ -1,4 +1,71 @@
-body{
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 150%;
+:root {
+  --light-green: #e9fce8;
+  --fontcolor: #003131;
+  --headlinecolor: #ffb829;
+  --light-yellow: #f7f3b5;
+}
+
+html, body
+{
+  background-color: var(--light-green);
+  font-family: Bahnschrift, Times New Roman, Arial, sans-serif;
+  text-align: center;
+  font-size: 120%;
+}
+a {
+  color: var(--fontcolor);
+  text-decoration: none;
+}
+header {
+  background-color: var(--fontcolor);
+  padding-bottom: 1px;
+  margin-bottom: 10px;
+}
+nav {
+  background-color: var(--light-yellow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  margin-bottom: 24px;
+}
+li {
+  display: inline-block;
+  padding: 8px;
+  width: 20%;
+}
+h1 {
+  color: var(--headlinecolor);
+  font-family: Rockwell, Times New Roman, Arial, sans-serif;
+  text-align: center;
+  font-style: bold;
+}
+main {
+  background-color: var(--light-green);
+  font-size: 110%;
+}
+p {
+  color: var(--fontcolor);
+  margin: 0 auto;
+  text-align: center;
+  width: 60%;
+  line-height: 150%;
+}
+div { 
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background-color: var(--light-yellow);
+  height: 200px;
+}
+img {
+  border-radius: 5px;
+}
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: var(--headlinecolor);
+  font-size: 80%;
 }
