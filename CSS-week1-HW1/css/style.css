@@ -12,26 +12,39 @@ html, body
   text-align: center;
   font-size: 120%;
 }
-a {
-  color: var(--fontcolor);
-  text-decoration: none;
-}
 header {
   background-color: var(--fontcolor);
   padding-bottom: 1px;
   margin-bottom: 10px;
 }
+nav a {
+  text-decoration: none;
+  font-size: 80%;
+  color: var(--fontcolor);
+}
+
 nav {
   background-color: var(--light-yellow);
   position: sticky;
   top: 0;
   z-index: 100;
   margin-bottom: 24px;
+  line-height: 20px;
+  list-style-type: none;
+}
+ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
 }
 li {
-  display: inline-block;
-  padding: 8px;
-  width: 20%;
+  list-style-type: none;
+}
+.current {
+  text-transform: uppercase;
+  color: var(--fontcolor);
+  border-bottom: 3px solid var(--fontcolor);
+  font-weight: bold;
 }
 h1 {
   color: var(--headlinecolor);
@@ -60,6 +73,9 @@ div {
 }
 img {
   border-radius: 5px;
+}
+#dawg {
+  border: 5px solid var(--headlinecolor);
 }
 footer {
   position: fixed;

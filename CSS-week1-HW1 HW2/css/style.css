@@ -1,0 +1,124 @@
+:root {
+  --light-green: #e9fce8;
+  --fontcolor: #003131;
+  --headlinecolor: #ffb829;
+  --light-yellow: #f7f3b5;
+}
+
+html, body
+{
+  background-color: var(--light-green);
+  font-family: Bahnschrift, Times New Roman, Arial, sans-serif;
+  text-align: center;
+  font-size: 120%;
+}
+header {
+  background-color: var(--fontcolor);
+  padding: 5px;
+  margin-bottom: 10px;
+}
+#skip {
+  text-decoration: none;
+  font-size: 80%;
+  color: var(--headlinecolor);
+  text-align: left;
+}
+nav a {
+  text-decoration: none;
+  font-size: 80%;
+  color: var(--fontcolor);
+}
+
+nav {
+  text-align: center;
+  background-color: var(--light-yellow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  margin-bottom: 24px;
+  line-height: 20px;
+  list-style-type: none;
+}
+ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+li {
+  list-style-type: none;
+}
+.current {
+  text-transform: uppercase;
+  color: var(--fontcolor);
+  border-bottom: 3px solid var(--fontcolor);
+  font-weight: bold;
+}
+h1 {
+  color: var(--headlinecolor);
+  font-family: Rockwell, Times New Roman, Arial, sans-serif;
+  text-align: center;
+  font-style: bold;
+}
+main {
+  background-color: var(--light-green);
+  font-size: 110%;
+  margin-bottom: 200px;
+}
+p {
+  color: var(--fontcolor);
+  margin: 0 auto;
+  text-align: center;
+  width: 60%;
+  line-height: 150%;
+}
+div { 
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background-color: var(--light-yellow);
+  height: auto;
+}
+div img {
+  border-radius: 5px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+#images_grid{
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 10px;
+  padding-right: 20px;
+  justify-content:
+}
+#images_grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#images_flex{
+  display: flex;
+  flex-wrap: wrap;
+  width: auto;
+  justify-content:space-evenly;
+  gap: 10px;
+}
+#dawg {
+  border: 5px solid var(--headlinecolor);
+}
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: var(--headlinecolor);
+  font-size: 80%;
+}
+#comeback{
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--fontcolor);
+  padding: 5px;
+  background-color: var(--light-green);
+}
